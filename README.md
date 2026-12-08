@@ -1,16 +1,33 @@
-# simple_todo
+# ✅ Flutter To-Do List
 
-A new Flutter project.
+A simple, clean to-do list app built with **Flutter** and Material 3.
 
-## Getting Started
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Add tasks from the text field (send button or the **Add** button)
+- Swipe a task to delete it
+- Numbered task cards and an empty-state message
+- Colours taken from the Material 3 colour scheme
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## What I practised
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Managing a list in state with `StatefulWidget` and `setState`
+- Text input with `TextEditingController`
+- Building lists with `ListView.separated`
+- Swipe-to-dismiss with `Dismissible`
+
+## Run it
+
+Requires the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
+
+```bash
+git clone https://github.com/ArrowBytes/flutter_basic_to_do.git
+cd flutter_basic_to_do
+flutter pub get
+flutter run
+```
+
+Runs on Android, iOS, web and desktop.
